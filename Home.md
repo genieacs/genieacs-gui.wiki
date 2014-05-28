@@ -1,3 +1,3 @@
-Welcome to the genieacs-gui wiki!
-
-Everything related to GenieACS-GUI can be found on the [GenieACS](https://github.com/zaidka/genieacs/wiki) wiki page.
+Welcome to the GenieACS-GUI wiki! Here you can find all relevant information to the GenieACS suite. It is tried to keep the information as current as possible. Feel free to add/change/correct if you see something missing or wrong.
+<br><br>
+[[GenieACS GUI Overview|GenieACS GUI Overview]]<br><br>
