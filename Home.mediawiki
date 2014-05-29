@@ -2,4 +2,4 @@ Welcome to the GenieACS-GUI wiki! Here you can find all relevant information to 
 <br><br>
 [[GenieACS GUI Overview|GenieACS GUI Overview]]<br>
 [[GenieACS GUI Config|GenieACS GUI Configuration]]<br>
-[[GenieACS GUI Mod|GenieACS GUI Modification]]<br>
+[[GenieACS GUI Mod|GenieACS GUI Modificatiosn]]<br>
