@@ -8,7 +8,3 @@ This segment of the wiki contains all related information for the GenieACS GUI. 
 [[GenieACS-GUI Presets|Tab - Presets]]<br>
 [[GenieACS-GUI Files|Tab - Files]]<br>
 <br>
-<b>Configuration:</b><br>
-<br/>
-<b>Modification:</b><br>
-<br/>
