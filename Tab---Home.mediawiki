@@ -1,1 +1,1 @@
-<span class="plainlinks">[https://www.dropbox.com/s/ufpxcidp0n2bq02/online_status.png]</span>
+<img src="https://www.dropbox.com/s/ufpxcidp0n2bq02/online_status.png"/>
