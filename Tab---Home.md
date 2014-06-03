@@ -3,8 +3,14 @@
 <br><br>
 After logging into Genie-ACS GUI you're welcome on the home tab. This tab is used to show the online status of all known CPEs to GenieACS. The status is divided into 3 categories.
 
-* Actually online
-* Recently online
-* Not seen for some time
+* Actually online (green)
+* Recently online (yellow)
+* Not seen for some time (red)
+
+Today the values are "hard-coded" and can be viewed in <i>/pathtogenieacs-gui/config/graphs.json.erb</i>. Following time thresholds are implemented
+
+* Actually Online = Inform or other message within the last 10 minutes
+* Recently Online = Inform or other message within the last 24 hours
+* Probably Offline = No Inform or other message within the last 24 hours
 
  
