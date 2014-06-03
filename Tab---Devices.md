@@ -8,6 +8,7 @@ With these filters, you can combine them, you can narrow down your selection to 
 <br>
 <br>
 <br>
+<br>
 If you selected the list view (no filter) a table is presented for all known entries. Those entries are presented with some data (which are known and stored in GenieACS database, if unknown you see "blank"):
 
 * Serial Number of the device
