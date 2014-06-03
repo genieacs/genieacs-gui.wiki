@@ -5,13 +5,13 @@ After logging into Genie-ACS GUI you're welcome on the home tab. This tab is use
 
 * Actually online (green)
 * Recently online (yellow)
-* Not seen for some time (red)
+* Probably offline (red)
 
 Today the values are "hard-coded" and can be viewed in <i>/pathtogenieacs-gui/config/graphs.json.erb</i>. Following time thresholds are implemented:
 
-* Actually Online = Inform or other message within the last 10 minutes
-* Recently Online = Inform or other message within the last 24 hours
-* Probably Offline = No Inform or other message within the last 24 hours
+* Actually online = Inform or other message within the last 10 minutes
+* Recently online = Inform or other message within the last 24 hours
+* Probably offline = No Inform or other message within the last 24 hours
 
 <br>
 <b>Future plans:</b>
