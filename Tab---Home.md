@@ -13,7 +13,7 @@ Today the values are "hard-coded" and can be viewed in <i>/pathtogenieacs-gui/co
 * Recently Online = Inform or other message within the last 24 hours
 * Probably Offline = No Inform or other message within the last 24 hours
 
-
+<br>
 <b>Future plans:</b>
 
 In future GenieACS is going to read out the Periodic Inform Interval value from a preset (which you send to a CPE for basic configuration) and with that value the threshold is adjusted dynamically. If you set PI Interval to, let's say 2 hours (7200 as value), GenieACS intpretes this and counts this CPE as online, as long as another PI after that duration is received
