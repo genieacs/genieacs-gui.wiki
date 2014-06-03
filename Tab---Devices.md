@@ -18,5 +18,4 @@ If you selected the list view (no filter) a table is presented for all known ent
 * WLAN SSID of the device
 * LastInform
 
-
-
+< Graphic here for list view >
