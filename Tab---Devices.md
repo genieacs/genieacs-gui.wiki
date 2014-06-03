@@ -7,4 +7,16 @@ With these filters, you can combine them, you can narrow down your selection to 
 <br>
 <br>
 <br>
-fqwegegw
+<br>
+If you selected the list view (no filter) a table is presented for all known entries. Those entries are presented with some data (which are known and stored in GenieACS database, if unknown you see "blank"):
+
+* Serial Number of the device
+* Product class of the device
+* Software version of the device
+* MAC address of the Interface (over which the connection to GenieACS was established)
+* IP address of current PPPoE Session (over which the connection to GenieACS was established)
+* WLAN SSID of the device
+* LastInform
+
+
+
