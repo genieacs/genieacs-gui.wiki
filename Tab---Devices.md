@@ -49,7 +49,7 @@ The summary segment displays some general data of the CPE. Definition of what pa
 
 The default summary looks like this:
 
-![Summary header in CPE view](https://github.com/Hezliman/Genie_Images/blob/Hezliman/images/devices%20tab%20cpe%20view%201.png)
+![Summary header in CPE view](https://raw.githubusercontent.com/Hezliman/Genie_Images/Hezliman/images/devices%20tab%20cpe%20view%201.png)
 <br>
 <br>
 
