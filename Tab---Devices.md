@@ -16,7 +16,9 @@ If you selected the list view (no filter) a table is presented for all known ent
 * MAC address of the Interface (over which the connection to GenieACS was established)
 * IP address of current PPPoE Session (over which the connection to GenieACS was established)
 * WLAN SSID of the device
-* LastInform
+* Last inform
 
 ![List view of devices](https://raw.githubusercontent.com/Hezliman/Genie_Images/Hezliman/images/devices%20tab%20list.png)
+
+Not seen in the image, but when you move your mouse pointer right to the <i>Last inform</i> value a <i>show</i> link will be displayed. Via that link you can open all information for the chosen CPE which are known and stored in the database.
 
