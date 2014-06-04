@@ -10,7 +10,7 @@ For existing presets you have the following choices:
 * Edit (edit the existing preset)
 * Destroy (delete the preset)
 
-If you want to build a new preset, use the <i>New preset</i> link. Due to the fact that the appearance of <i>edit<i/> and <i>New preset<i/> link is the same, there's only one screenshot of it. The following page is displayed:
+If you want to build a new preset, use the <i>New preset</i> link. Due to the fact that the appearance of <i>edit</i> and <i>New preset</i> link is the same, there's only one screenshot of it. The following page is displayed:
 
 <img src="https://raw.githubusercontent.com/Hezliman/Genie_Images/Hezliman/images/presets%20tab%202.png" />
 
