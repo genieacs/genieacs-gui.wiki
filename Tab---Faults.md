@@ -7,11 +7,11 @@ Like the <i>devices tab</i>, the <i>faults tab</i> consists of two parts, a filt
 * Task (kind of task, e.g. <insert example string here>)
 * Date
 
-Below the filter is the list segment. Here all faults are listed with to following data:
+Below the filter follows the fault-entry-table. Here all faults are listed with to following data:
 
 * Device
 * Task
 * Retries 
 * Date
 
-Most interesting point here is <i>Retries</i>. GenieACS retries to accomplish a task 3 times.  
+Most interesting point here is <i>Retries</i>. GenieACS retries to accomplish a task 3 times.
