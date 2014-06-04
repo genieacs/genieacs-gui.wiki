@@ -18,4 +18,5 @@ If you selected the list view (no filter) a table is presented for all known ent
 * WLAN SSID of the device
 * LastInform
 
-< Graphic here for list view >
+![List view of devices](https://raw.githubusercontent.com/Hezliman/Genie_Images/Hezliman/images/devices%20tab%20list.png)
+
