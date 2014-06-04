@@ -76,4 +76,6 @@ Below the parameters table you furher find 3 option
 
 * Reboot - reboots the CPE
 * Factory reset - resets the CPE to it's factory defaults
-* Push File - sends a vendor config file to the CPE
+* Push File - sends file to the CPE
+
+The Push File link is mainly used for upgrading device's firmware. The reason this was not called simply "Upgrade" is because it's not strictly just for firmware upgrade. You could push configuration files, web content (for device's admin portal), or other kind of files depending on the device. But the main use is firmware upgrade.
