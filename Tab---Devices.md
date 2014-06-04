@@ -51,7 +51,7 @@ The default summary looks like this:
 
 ![Summary header in CPE view](https://raw.githubusercontent.com/Hezliman/Genie_Images/Hezliman/images/devices%20tab%20cpe%20view%201.png)
 
-<b>Hint!:</b> Above the summary header is the <i>tag</i> function. With this you can assign a tag value (be it unique or as group tag) for the purpose to allow grouping of devices for search and preset conditions (tag is a preset condition, see [[https://github.com/zaidka/genieacs-gui/wiki/Tab---Presets Presets]]). It's not TR-069 functionality, just a mechanism implemented in GenieACS.
+<b>Hint!:</b> Above the summary header is the <i>tag</i> function. With this you can assign a tag value (be it unique or as group tag) for the purpose to allow grouping of devices for search and preset conditions (tag is a preset condition, see [https://github.com/zaidka/genieacs-gui/wiki/Tab---Presets Presets](https://github.com/zaidka/genieacs-gui/wiki/Tab---Presets)). It's not TR-069 functionality, just a mechanism implemented in GenieACS.
 <br>
 <br>
 
