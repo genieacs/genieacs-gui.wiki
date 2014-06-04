@@ -20,5 +20,12 @@ If you selected the list view (no filter) a table is presented for all known ent
 
 ![List view of devices](https://raw.githubusercontent.com/Hezliman/Genie_Images/Hezliman/images/devices%20tab%20list.png)
 
+On the lower end there is link <i>Download</i> with which you can download the whole (displayed, depending on filters) list as .csv file.
+
 Not seen in the image, but when you move your mouse pointer right to the <i>Last inform</i> value a <i>show</i> link will be displayed. Via that link you can open all information for the chosen CPE which are known and stored in the database.
 
+The "view" page for a given CPE is divided into 3 segments:
+
+* Summary header
+* Task queue
+* Device paramters
