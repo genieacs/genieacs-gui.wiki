@@ -39,7 +39,7 @@ The "view" page for a given CPE is divided into 3 segments:
 
 * Summary header
 * Task queue
-* Device paramters
+* Device parameters
 <br>
 <br>
 <u>Summary header:</u>
