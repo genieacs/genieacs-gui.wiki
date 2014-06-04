@@ -6,5 +6,6 @@ This segment of the wiki contains all related information for the GenieACS GUI. 
 [[GenieACS-GUI Devices|Tab - Devices]]<br>
 [[GenieACS-GUI Faults|Tab - Faults]]<br>
 [[GenieACS-GUI Presets|Tab - Presets]]<br>
+[[GenieACS-GUI Objects|Tab - Objects]]<br>
 [[GenieACS-GUI Files|Tab - Files]]<br>
 <br>
