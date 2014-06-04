@@ -40,7 +40,8 @@ The "view" page for a given CPE is divided into 3 segments:
 * Summary header
 * Task queue
 * Device paramters
-
+<br>
+<br>
 <u>Summary header:</u>
 
 The summary segment displays some general data of the CPE. Definition of what parameters are to be displayed can be found in <i>/pathtogenieacs-gui/config/summary_parameters.yml</i>. If you want to changed those, you have to change the "backend" (GenieACS) too. For that, see _**<insert link for summary modification later>**_
@@ -48,13 +49,15 @@ The summary segment displays some general data of the CPE. Definition of what pa
 The default summary looks like this:
 
 ![Summary header in CPE view](https://github.com/Hezliman/Genie_Images/blob/Hezliman/images/devices%20tab%20cpe%20view%201.png)
-
+<br>
+<br>
 <u>Task queue:</u>
 
 The next segment is the task queue. If CPE isn't recognized online anymore, GenieACS stores a task and the status can be seen here. Apparently there is no running task at the moment
 
 ![Task queue](https://raw.githubusercontent.com/Hezliman/Genie_Images/Hezliman/images/devices%20tab%20cpe%20view%202.png)
-
+<br>
+<br>
 <u>Device parameters:</u>
 
 The last segment is device parameters, main object on devices view. Here you can find all parameters (according to the specifications (e.g. TR-069, TR-098 etc.) & proprietary ones) who were sent from CPE to ACS and stored in the database. 
