@@ -52,6 +52,7 @@ The default summary looks like this:
 ![Summary header in CPE view](https://github.com/Hezliman/Genie_Images/blob/Hezliman/images/devices%20tab%20cpe%20view%201.png)
 <br>
 <br>
+
 <u>Task queue:</u>
 
 The next segment is the task queue. If CPE isn't recognized online anymore, GenieACS stores a task and the status can be seen here. Apparently there is no running task at the moment
