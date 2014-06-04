@@ -10,6 +10,8 @@ With these filters, as previously mentioned you can combine them with another, y
 <br>
 <br>
 <br>
+**List view:**
+
 If you selected the list view (no filter) a table is presented for all known entries. Those entries are presented with some data (which are known and stored in GenieACS database, if unknown you see <i>blank</i>):
 
 * Serial Number of the device
@@ -25,6 +27,8 @@ If you selected the list view (no filter) a table is presented for all known ent
 On the lower end there is link <i>Download</i> with which you can download the whole (displayed, depending on filters) list as .csv file.
 
 Not seen in the image, but when you move your mouse pointer right to the <i>Last inform</i> value a <i>show</i> link will be displayed. Via that link you can open all information for the chosen CPE which are known and stored in the database.
+
+**Device view:**
 
 The "view" page for a given CPE is divided into 3 segments:
 
