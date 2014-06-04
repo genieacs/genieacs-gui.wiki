@@ -43,7 +43,7 @@ The "view" page for a given CPE is divided into 3 segments:
 <br>
 <br>
 <u>Summary header:</u>
-
+<u>Summary header:</u>
 The summary segment displays some general data of the CPE. Definition of what parameters are to be displayed can be found in <i>/pathtogenieacs-gui/config/summary_parameters.yml</i>. If you want to changed those, you have to change the "backend" (GenieACS) too. For that, see _**<insert link for summary modification later>**_
 
 The default summary looks like this:
