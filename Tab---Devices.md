@@ -35,3 +35,33 @@ The "view" page for a given CPE is divided into 3 segments:
 * Summary header
 * Task queue
 * Device paramters
+
+<u>Summary header:</u>
+
+The summary segment displays some general data of the CPE. Definition of what parameters are to be displayed can be found in <i>/pathtogenieacs-gui/config/summary_parameters.yml</i>. If you want to changed those, you have to change the "backend" (GenieACS) too. For that, see _**<insert link for summary modification later>**_
+
+The default summary looks like this:
+
+![Summary header in CPE view](https://github.com/Hezliman/Genie_Images/blob/Hezliman/images/devices%20tab%20cpe%20view%201.png)
+
+<u>Task queue:</u>
+
+The next segment is the task queue. If CPE isn't recognized online anymore, GenieACS stores a task and the status can be seen here. Apparently there is no running task at the moment
+
+![Task queue](https://raw.githubusercontent.com/Hezliman/Genie_Images/Hezliman/images/devices%20tab%20cpe%20view%202.png)
+
+<u>Device parameters:</u>
+
+The last segment is device parameters, main object on devices view. Here you can find all parameters (according to the specifications (e.g. TR-069, TR-098 etc.) & proprietary ones) who were sent from CPE to ACS and stored in the database. 
+
+Above the parameters table you find a search bar. If you look for a certain parameter and you know it's name, simply enter it here and if it's in the list, it will be displayed solely.
+
+It is not shown in screenshot, but when you hover over an entry, options like <i>edit</i> (to change the value) or <i>refresh</i> (to retrieve the latest value) are displayed. What option is displayed depends on the implemented service model within the TR069 client of the CPE. The same applies to proprietary Nodes.
+
+![Device parameters entry list](https://raw.githubusercontent.com/Hezliman/Genie_Images/Hezliman/images/devices%20tab%20cpe%20view%203.png)
+
+Below the parameters table you furher find 3 option
+
+* Reboot - reboots the CPE
+* Factory reset - resets the CPE to it's factory defaults
+* Push File - sends a vendor config file to the CPE
