@@ -1,5 +1,3 @@
-<b>Devices Tab</b>
-<br><br>
 The devices tab consists of two parts, filters and the list view, and gives you an overview over all CPEs (that were connected to GenieACS once) Thos occurs regardless of their current <i>online state</i>. As more CPEs connect to the ACS, the longer and confusing that list gets. It is advised to apply one or more filter.
 <br>
 <br>
