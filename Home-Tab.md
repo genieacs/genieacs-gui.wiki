@@ -1,5 +1,5 @@
 <img src="https://raw.githubusercontent.com/Hezliman/Genie_Images/Hezliman/images/home%20tab%20online%20status.png" align="right" vspace="10" hspace="20" alt="Text?">
-<b>Home Tab</b>
+
 <br><br>
 After logging into Genie-ACS GUI you're welcome on the home tab. This tab is used to show the online status of all known CPEs to GenieACS. The status is divided into 3 categories:
 
@@ -7,17 +7,16 @@ After logging into Genie-ACS GUI you're welcome on the home tab. This tab is use
 * Recently online (yellow)
 * Probably offline (red)
 
-Today the values are "hard-coded" and can be viewed in <i>/pathtogenieacs-gui/config/graphs.json.erb</i>. Following time thresholds are implemented:
+Today the values are "hard-coded" and can be viewed in <i>genieacs-gui/config/graphs.json.erb</i>. Following time thresholds are implemented:
 
-* Actually online = Inform or other message within the last 10 minutes
+* Actually online = Inform or other message within the last 30 minutes
 * Recently online = Inform or other message within the last 24 hours
 * Probably offline = No Inform or other message within the last 24 hours
 
 <br>
 <b>Future plans:</b>
 
-In future GenieACS is going to read out the Periodic Inform Interval value from a preset (which you send to a CPE for basic configuration) and with that value the threshold is adjusted dynamically. If you set PI Interval to, let's say 2 hours (7200 as value), GenieACS intpretes this and counts this CPE as online, as long as another PI after that duration is received
-
+In future GenieACS is going to read out the Periodic Inform Interval value from a preset (which you send to a CPE for basic configuration) and with that value the threshold is adjusted dynamically. If you set the PI Interval to let's say 2 hours (7200 as value), GenieACS interprets this and counts this CPE as online, as long as another PI after that duration is received.
 
 
  
