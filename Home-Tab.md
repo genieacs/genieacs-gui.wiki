@@ -1,4 +1,4 @@
-<img src="https://i.imgur.com/1IO7cnt.png" style="width: 722px; height: 750px" vspace="10" hspace="20" alt="Home screen">
+<img src="https://i.imgur.com/1IO7cnt.png" style="width: 722px; height: 750px" alt="Home screen">
 
 After logging into Genie-ACS GUI you're welcome on the home tab. This tab is used to show the online status of all known CPEs to GenieACS. The status is divided into 3 categories:
 
