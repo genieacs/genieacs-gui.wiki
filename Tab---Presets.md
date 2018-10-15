@@ -36,5 +36,5 @@ TR069 events that will trigger the preset. If no events are entered, then every 
 Required precondition(s) for the preset to execute. Available options are taken directly from the /genieacs-gui/config/index_parameters.yml/ file. See [GenieACS GUI Config](https://github.com/genieacs/genieacs-gui/wiki/GenieACS-GUI-Config) for more information. All preconditions must be met for the preset to execute.
 
 ### Configurations
-<img src="https://i.imgur.com/B9A3lIP" width="116" height="177" alt="Configuration options" />
+<img src="https://i.imgur.com/B9A3lIP.png" width="116" height="177" alt="Configuration options" />
 Available options for setting parameter values, adding/removing tags, executing provision scripts, etc.
