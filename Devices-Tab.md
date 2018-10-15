@@ -5,7 +5,7 @@ The devices tab consists of two parts, filters and the list view, and gives you 
 **Filter:**
 
 <img src="https://raw.githubusercontent.com/Hezliman/Genie_Images/Hezliman/images/devices%20tab%20filter.png" align="right" vspace="10" hspace="20" alt="Text?">
-With these filters, as previously mentioned you can combine them with another, you can narrow down your selection to present you only those CPEs you want to see. There is a transition from <i>home tab</i> to <i>devices tab</i> with preset filter (lastInform). So if you choose all <i>online</i> CPEs on home, only those who match that creteria will be presented on the devicees tabs. If you want to see all entries change to <i>Devices</i> directly via GUI.  
+With these filters, as previously mentioned you can combine them with another, you can narrow down your selection to present you only those CPEs you want to see. There is a transition from <i>home tab</i> to <i>devices tab</i> with preset filter (lastInform). So if you choose all <i>online</i> CPEs on home, only those who match that creteria will be presented on the devices tabs. If you want to see all entries change to <i>Devices</i> directly via GUI.  
 <br>
 <br>
 <br>
