@@ -1,5 +1,3 @@
-# Presets Tab
-<br><br>
 On the _Presets tab_ you're able to build presets based on weight (significance), preconditions to be matched and actions to be executed. If you already created a preset, you'll find listing of them all.
 
 <img src="https://i.imgur.com/qLX6s81.png" sytle="width: 659px; height: 550px" />
