@@ -27,7 +27,7 @@ The format is "<duration in seconds> <cron expression>". The cron expression spe
 
 Cron expression is in the format of: seconds minute hour day date.
 
-For example, a schedule expression of _3600 * * 3 * 1-5_ would execute every morning from 3 AM to 4 AM for the months of Jan to May. Time specified is in UTC.
+For example, a schedule expression of _3600 0 3 * * 1-5_ would execute every morning from 3 AM to 4 AM for the months of Jan to May. Time specified is in UTC.
 
 ### Events
 TR069 events that will trigger the preset. If no events are entered, then every time the CPE communicates with the ACS the preset will be evaluated. If event names are specified, all must be present. To exclude an event, prepend *-* to the event name.
