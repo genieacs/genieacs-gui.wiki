@@ -2,10 +2,10 @@ This segment of the wiki contains all related information for the GenieACS GUI. 
 
 <b>General Overview:</b><br>
 <br>
-[[GenieACS-GUI Home|Tab - Home]]<br>
-[[GenieACS-GUI Devices|Tab - Devices]]<br>
-[[GenieACS-GUI Faults|Tab - Faults]]<br>
-[[GenieACS-GUI Presets|Tab - Presets]]<br>
-[[GenieACS-GUI Objects|Tab - Objects]]<br>
-[[GenieACS-GUI Files|Tab - Files]]<br>
+[[GenieACS-GUI Home|Home-Tab]]<br>
+[[GenieACS-GUI Devices|Devices-Tab]]<br>
+[[GenieACS-GUI Faults|Faults-Tab]]<br>
+[[GenieACS-GUI Presets|Presets-Tab]]<br>
+[[GenieACS-GUI Objects|Objects-Tab]]<br>
+[[GenieACS-GUI Files|Files-Tab]]<br>
 <br>
